@@ -8,12 +8,28 @@ usage() {
 	echo "Usage: source $(basename "${BASH_SOURCE[0]}") && <function>"
 	echo ""
 	echo "Functions:"
-	echo "  kdev_build                    Start docker build environment"
+	echo "  kdev_build [cmd]              Start docker build environment or run command"
 	echo "  kdev_push <src> [dst]         Copy files to QEMU rootfs image"
 	echo "  kdev_run <mode>               Run QEMU (terminal|debug|internet|bridge)"
 }
 
-alias kdev_build='docker run -it --rm -v $PWD:/workspace -w /workspace --hostname kernel-dev $KDEV_DOCKER_IMAGE bash'
+kdev_build() {
+	if [ $# -eq 0 ]; then
+		docker run -it --rm \
+			-v "$PWD:/workspace" \
+			-w /workspace \
+			--hostname kernel-dev \
+			"$KDEV_DOCKER_IMAGE" \
+			bash
+	else
+		docker run --rm \
+			-v "$PWD:/workspace" \
+			-w /workspace \
+			--hostname kernel-dev \
+			"$KDEV_DOCKER_IMAGE" \
+			bash -lc "$*"
+	fi
+}
 
 # 传输文件到 rootfs.img
 kdev_push() {
