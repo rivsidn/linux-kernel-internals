@@ -226,6 +226,8 @@
 ## 内核调试
 
 - [内核调试](内核调试/README.md)
+  - [内核调试环境构建工具](tools/kdev_bootstrap/README.md)
+  - [内核实验示例](samples/README.md)
   - [debootstrap命令](内核调试/debootstrap命令.md)
   - [制作docker镜像](内核调试/制作docker镜像.md)
   - [构建QEMU根文件系统](内核调试/构建QEMU根文件系统.md)

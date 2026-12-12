@@ -2,6 +2,9 @@
 
 [按内核版本查阅原理图](graphs/README.md)
 
+- [内核调试环境构建工具](tools/kdev_bootstrap/README.md)
+- [内核实验示例](samples/README.md)
+
 
 ## 整理图格式
 
