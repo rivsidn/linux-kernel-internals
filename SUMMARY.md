@@ -2,6 +2,8 @@
 
 - [Introduction](README.md)
 
+- [内核原理图](graphs/README.md)
+
 ## 内核开发
 
 - [内核开发](developer/README.md)

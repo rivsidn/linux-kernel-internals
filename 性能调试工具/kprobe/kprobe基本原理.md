@@ -45,5 +45,5 @@ Kretprobe 内部同样依赖于Kprobe，`int 3` 添加在函数起始位置.
 
 ### 相关图
 
-- [kprobe工作原理图](/home/yuchao/github/kernel_graph/2.6.35.6/kernel/kprobe.drawio)
+- [kprobe工作原理图](../../graphs/2.6.35.6/kernel/kprobe.drawio)
 

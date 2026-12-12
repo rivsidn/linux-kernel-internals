@@ -1,5 +1,7 @@
 # linux-kernel
 
+[按内核版本查阅原理图](graphs/README.md)
+
 
 ## 整理图格式
 

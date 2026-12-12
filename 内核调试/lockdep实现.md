@@ -22,10 +22,10 @@
 
 ### 相关图
 
-- [lock_class锁类](/home/yuchao/github/kernel_graph/2.6.35.6/kernel/lock_class.dia)
-- [held_lock](/home/yuchao/github/kernel_graph/2.6.35.6/kernel/held_lock.dia)
-- [lock_list锁链表](/home/yuchao/github/kernel_graph/2.6.35.6/kernel/lock_list.dia)
-- [lock_chain锁链](/home/yuchao/github/kernel_graph/2.6.35.6/kernel/lock_chain.dia)
+- [lock_class锁类](../graphs/2.6.35.6/kernel/lock_class.dia)
+- [held_lock](../graphs/2.6.35.6/kernel/held_lock.dia)
+- [lock_list锁链表](../graphs/2.6.35.6/kernel/lock_list.dia)
+- [lock_chain锁链](../graphs/2.6.35.6/kernel/lock_chain.dia)
 
 
 ### TODO
